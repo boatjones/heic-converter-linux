@@ -22,10 +22,11 @@ commands.
 
 ## Requirements and compatibility
 
-The target platform is **Linux Mint 22.x (MATE/Caja)**, based on Ubuntu 24.04.
-The code uses standard Python and freedesktop desktop integration, so other
-Linux desktops may work too, but their GUI and file association behavior
-have not been verified.
+Developed for Linux Mint 22.x. The application uses Python Tkinter, libheif and 
+standard freedesktop.org desktop integration, and is expected to work with MATE, 
+Cinnamon, XFCE, KDE Plasma, GNOME and other compatible Linux desktop environments. 
+Compatibility reports from users of other distributions and desktop environments 
+are welcome.
 
 You need:
 
